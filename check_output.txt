@@ -1,0 +1,5 @@
+Adjoint polynomial tests: 198 and 594 time-dependent tests
+Detected variants: Hessian sign, bias depends on z, damping, time derivative
+Moment tensors: 216 with 72 rank-one sharp cases
+Omitting pressure failed all rank-one controls.
+Separable Gaussian normalization and dissipation checks: 45
